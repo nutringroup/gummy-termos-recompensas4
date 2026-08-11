@@ -16,7 +16,9 @@ const StickyNav = () => {
             onClick={() => scrollTo(s.number)}
             className="text-left text-xs text-muted-foreground hover:text-primary transition-colors px-3 py-1.5 rounded-lg hover:bg-accent"
           >
-            <span className="font-mono mr-1.5 text-muted-foreground/50">{s.number}</span>
+            {!s.hideNumber && (
+              <span className="font-mono mr-1.5 text-muted-foreground/50">{s.number}</span>
+            )}
             {s.navLabel}
           </button>
         ))}

@@ -2,9 +2,13 @@ import { motion } from "framer-motion";
 import {
   Eye, ShieldCheck, FileText, Video, CreditCard, Share2,
   Settings, CheckCircle2, AlertTriangle, XCircle, Calendar,
+  Trophy, HelpCircle, Radio, Ban,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { ReactNode } from "react";
+import {
+  Accordion, AccordionContent, AccordionItem, AccordionTrigger,
+} from "@/components/ui/accordion";
 import { useContent } from "@/hooks/useContent";
 import { renderText } from "@/lib/render-text";
 import type { ContentBlock } from "@/lib/content-types";
@@ -12,6 +16,7 @@ import type { ContentBlock } from "@/lib/content-types";
 const ICONS: Record<string, LucideIcon> = {
   Eye, ShieldCheck, FileText, Video, CreditCard,
   Share2, Settings, AlertTriangle, Calendar,
+  Trophy, HelpCircle, Radio, Ban,
 };
 
 interface SectionProps {
@@ -20,9 +25,10 @@ interface SectionProps {
   icon: LucideIcon;
   children: ReactNode;
   delay?: number;
+  hideNumber?: boolean;
 }
 
-const Section = ({ number, title, icon: Icon, children, delay = 0 }: SectionProps) => (
+const Section = ({ number, title, icon: Icon, children, delay = 0, hideNumber }: SectionProps) => (
   <motion.section
     id={`section-${number}`}
     initial={{ opacity: 0, y: 20 }}
@@ -36,7 +42,8 @@ const Section = ({ number, title, icon: Icon, children, delay = 0 }: SectionProp
         <Icon className="w-4 h-4 text-accent-foreground" />
       </div>
       <h2 className="text-xl font-bold text-foreground">
-        <span className="text-muted-foreground mr-1">{number}.</span> {title}
+        {!hideNumber && <span className="text-muted-foreground mr-1">{number}.</span>}
+        {title}
       </h2>
     </div>
     <div className="pl-12 space-y-4">{children}</div>
@@ -104,6 +111,90 @@ function renderBlock(block: ContentBlock, idx: number) {
           )}
         </div>
       );
+    case "table":
+      return (
+        <div key={idx} className="space-y-2">
+          {block.caption && (
+            <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+              {block.caption}
+            </p>
+          )}
+          <div className="gummy-card-shadow rounded-2xl bg-card overflow-hidden">
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm border-collapse">
+                <thead>
+                  <tr className="bg-accent">
+                    {block.headers.map((header, i) => (
+                      <th
+                        key={i}
+                        scope="col"
+                        className={`px-3 sm:px-4 py-3 font-semibold text-accent-foreground text-[11px] sm:text-xs uppercase tracking-wide ${
+                          i === block.headers.length - 1 && block.headers.length > 1
+                            ? "text-right"
+                            : "text-left"
+                        }`}
+                      >
+                        {header}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {block.rows.map((row, i) => (
+                    <tr
+                      key={i}
+                      className={`border-t border-border ${row.highlight ? "bg-gummy-warm-bg" : ""}`}
+                    >
+                      {row.cells.map((cell, j) => {
+                        const isLast = j === row.cells.length - 1 && row.cells.length > 1;
+                        return (
+                          <td
+                            key={j}
+                            className={`px-3 sm:px-4 py-3 tabular-nums ${
+                              isLast
+                                ? `text-right font-bold whitespace-nowrap ${
+                                    row.highlight ? "text-secondary" : "text-primary"
+                                  }`
+                                : "text-foreground/85"
+                            }`}
+                          >
+                            {renderText(cell)}
+                          </td>
+                        );
+                      })}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+          {block.footnote && (
+            <p className="text-xs text-muted-foreground leading-relaxed">
+              {renderText(block.footnote)}
+            </p>
+          )}
+        </div>
+      );
+    case "faq":
+      return (
+        <Accordion key={idx} type="single" collapsible className="w-full">
+          {block.items.map((item, i) => (
+            <AccordionItem key={i} value={`faq-${idx}-${i}`}>
+              <AccordionTrigger className="text-left text-sm font-semibold text-foreground hover:no-underline gap-4">
+                <span>
+                  <span className="text-muted-foreground/60 font-mono mr-2">
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                  {item.question}
+                </span>
+              </AccordionTrigger>
+              <AccordionContent className="text-foreground/75 leading-relaxed pl-8 pr-4">
+                {renderText(item.answer)}
+              </AccordionContent>
+            </AccordionItem>
+          ))}
+        </Accordion>
+      );
     default:
       return null;
   }
@@ -122,6 +213,7 @@ const CampaignSections = () => {
             title={section.title}
             icon={Icon}
             delay={i * 0.05}
+            hideNumber={section.hideNumber}
           >
             {section.blocks.map((block, blockIdx) => renderBlock(block, blockIdx))}
           </Section>

@@ -175,6 +175,178 @@ function ListEditor({
   );
 }
 
+function TableEditor({
+  block,
+  onChange,
+}: {
+  block: Extract<ContentBlock, { type: "table" }>;
+  onChange: (block: ContentBlock) => void;
+}) {
+  const { headers, rows } = block;
+
+  const setHeader = (i: number, value: string) => {
+    const next = [...headers];
+    next[i] = value;
+    onChange({ ...block, headers: next });
+  };
+
+  const setCell = (rowIdx: number, cellIdx: number, value: string) => {
+    const next = rows.map((r, i) =>
+      i === rowIdx ? { ...r, cells: r.cells.map((c, j) => (j === cellIdx ? value : c)) } : r
+    );
+    onChange({ ...block, rows: next });
+  };
+
+  const addRow = () =>
+    onChange({ ...block, rows: [...rows, { cells: headers.map(() => "") }] });
+
+  return (
+    <div className="space-y-3 p-4 rounded-xl bg-accent/20 border">
+      <p className="text-xs font-medium text-muted-foreground uppercase tracking-wide">Tabela</p>
+
+      <div className="space-y-1">
+        <label className="text-xs text-muted-foreground">Legenda (opcional)</label>
+        <Input
+          value={block.caption ?? ""}
+          onChange={(e) => onChange({ ...block, caption: e.target.value })}
+          className="text-sm"
+          placeholder="Ex.: Tabela de Premiação — GMV Geral"
+        />
+      </div>
+
+      <div className="space-y-1">
+        <label className="text-xs text-muted-foreground">Cabeçalhos</label>
+        <div className="flex gap-2">
+          {headers.map((header, i) => (
+            <Input
+              key={i}
+              value={header}
+              onChange={(e) => setHeader(i, e.target.value)}
+              className="text-xs flex-1"
+            />
+          ))}
+        </div>
+      </div>
+
+      <div className="space-y-2">
+        <label className="text-xs text-muted-foreground">Linhas</label>
+        {rows.map((row, rowIdx) => (
+          <div key={rowIdx} className="flex gap-2 items-center">
+            {row.cells.map((cell, cellIdx) => (
+              <Input
+                key={cellIdx}
+                value={cell}
+                onChange={(e) => setCell(rowIdx, cellIdx, e.target.value)}
+                className="text-xs flex-1"
+              />
+            ))}
+            <label className="flex items-center gap-1 text-xs text-muted-foreground shrink-0">
+              <input
+                type="checkbox"
+                checked={!!row.highlight}
+                onChange={(e) =>
+                  onChange({
+                    ...block,
+                    rows: rows.map((r, i) =>
+                      i === rowIdx ? { ...r, highlight: e.target.checked } : r
+                    ),
+                  })
+                }
+                className="w-3.5 h-3.5"
+              />
+              Destaque
+            </label>
+            <Button
+              variant="ghost"
+              size="icon"
+              className="shrink-0 text-destructive hover:text-destructive h-8 w-8"
+              onClick={() => onChange({ ...block, rows: rows.filter((_, i) => i !== rowIdx) })}
+            >
+              <Trash2 className="w-3.5 h-3.5" />
+            </Button>
+          </div>
+        ))}
+        <Button variant="outline" size="sm" className="w-full text-xs" onClick={addRow}>
+          <Plus className="w-3 h-3 mr-1" /> Adicionar linha
+        </Button>
+      </div>
+
+      <div className="space-y-1">
+        <label className="text-xs text-muted-foreground">Nota de rodapé (opcional)</label>
+        <Input
+          value={block.footnote ?? ""}
+          onChange={(e) => onChange({ ...block, footnote: e.target.value })}
+          className="text-sm"
+        />
+      </div>
+    </div>
+  );
+}
+
+function FaqEditor({
+  block,
+  onChange,
+}: {
+  block: Extract<ContentBlock, { type: "faq" }>;
+  onChange: (block: ContentBlock) => void;
+}) {
+  const { items } = block;
+
+  const update = (i: number, key: "question" | "answer", value: string) =>
+    onChange({
+      ...block,
+      items: items.map((item, idx) => (idx === i ? { ...item, [key]: value } : item)),
+    });
+
+  return (
+    <div className="space-y-3 p-4 rounded-xl bg-accent/20 border">
+      <p className="text-xs font-medium text-muted-foreground uppercase tracking-wide">
+        Perguntas frequentes ({items.length})
+      </p>
+      <div className="space-y-3">
+        {items.map((item, i) => (
+          <div key={i} className="space-y-1.5 p-3 rounded-lg bg-card border">
+            <div className="flex gap-2 items-center">
+              <span className="text-xs font-mono text-muted-foreground shrink-0 w-6">
+                {String(i + 1).padStart(2, "0")}
+              </span>
+              <Input
+                value={item.question}
+                onChange={(e) => update(i, "question", e.target.value)}
+                className="text-sm flex-1 font-medium"
+                placeholder="Pergunta"
+              />
+              <Button
+                variant="ghost"
+                size="icon"
+                className="shrink-0 text-destructive hover:text-destructive h-8 w-8"
+                onClick={() => onChange({ ...block, items: items.filter((_, idx) => idx !== i) })}
+              >
+                <Trash2 className="w-3.5 h-3.5" />
+              </Button>
+            </div>
+            <Textarea
+              value={item.answer}
+              onChange={(e) => update(i, "answer", e.target.value)}
+              rows={2}
+              className="text-sm ml-8 w-[calc(100%-2rem)]"
+              placeholder="Resposta. Use **negrito**, ==destaque==, [link](url)"
+            />
+          </div>
+        ))}
+      </div>
+      <Button
+        variant="outline"
+        size="sm"
+        className="w-full text-xs"
+        onClick={() => onChange({ ...block, items: [...items, { question: "", answer: "" }] })}
+      >
+        <Plus className="w-3 h-3 mr-1" /> Adicionar pergunta
+      </Button>
+    </div>
+  );
+}
+
 function BlockEditor({
   block,
   onChange,
@@ -216,6 +388,12 @@ function BlockEditor({
         onFooterChange={(footer) => onChange({ ...block, footer })}
       />
     );
+  }
+  if (block.type === "table") {
+    return <TableEditor block={block} onChange={onChange} />;
+  }
+  if (block.type === "faq") {
+    return <FaqEditor block={block} onChange={onChange} />;
   }
   return null;
 }

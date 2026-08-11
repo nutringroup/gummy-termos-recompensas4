@@ -17,11 +17,29 @@ export interface ListItem {
   variant: "check" | "warning" | "x";
 }
 
+export interface TableRow {
+  cells: string[];
+  highlight?: boolean;
+}
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
 export type ContentBlock =
   | { type: "paragraph"; text: string }
   | { type: "list"; items: ListItem[] }
   | { type: "note"; text: string }
-  | { type: "danger-list"; items: ListItem[]; footer?: string };
+  | { type: "danger-list"; items: ListItem[]; footer?: string }
+  | {
+      type: "table";
+      caption?: string;
+      headers: string[];
+      rows: TableRow[];
+      footnote?: string;
+    }
+  | { type: "faq"; items: FaqItem[] };
 
 export interface Section {
   number: string;
@@ -29,6 +47,8 @@ export interface Section {
   navLabel: string;
   icon: string;
   blocks: ContentBlock[];
+  /** Oculta o prefixo "NN." no título (o número segue valendo como âncora). */
+  hideNumber?: boolean;
 }
 
 export interface FooterContent {
