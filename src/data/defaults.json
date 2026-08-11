@@ -1,15 +1,15 @@
 {
   "hero": {
     "title": "Mega Campanha",
-    "titleHighlight": "Gummy Original — TikTok Shop",
-    "subtitle": "Tudo o que você precisa saber para maximizar suas comissões e garantir suas recompensas extras na Mega Campanha Gummy Original × TikTok Shop."
+    "titleHighlight": "Gummy Original — Edição Agosto",
+    "subtitle": "Regulamento oficial da Mega Campanha Gummy Original no TikTok Shop. Quanto mais GMV válido você gerar entre 01 e 31 de agosto, maior a sua premiação em PIX."
   },
   "stats": [
     {
       "icon": "Calendar",
       "label": "Período",
-      "value": "11/05 — 31/05",
-      "sublabel": "2026 · Até 23h59 (BRT)",
+      "value": "01/08 — 31/08",
+      "sublabel": "2026 · 00h00 até 23h59 (BRT)",
       "highlight": false
     },
     {
@@ -23,7 +23,7 @@
       "icon": "Hash",
       "label": "Hashtag Oficial",
       "value": "#GummyOriginal",
-      "sublabel": "Obrigatória em todos os vídeos",
+      "sublabel": "Obrigatória em todos os conteúdos",
       "highlight": true
     }
   ],
@@ -34,8 +34,58 @@
       "navLabel": "Visão Geral",
       "icon": "Eye",
       "blocks": [
-        { "type": "paragraph", "text": "Campanha promocional voltada para criadores afiliados da TikTok Shop, com o objetivo de impulsionar vendas por meio de conteúdos alinhados à narrativa da marca." },
-        { "type": "paragraph", "text": "Durante o período da campanha, os participantes poderão gerar receita por meio de comissões na plataforma e, adicionalmente, conquistar recompensas com base no desempenho em vendas e na produção de conteúdo." }
+        { "type": "paragraph", "text": "A **Mega Campanha Gummy Original — Edição Agosto** é uma iniciativa criada para reconhecer e recompensar os creators afiliados que mais impulsionam as vendas da Gummy Original no TikTok Shop." },
+        { "type": "paragraph", "text": "O funcionamento é simples: quanto mais GMV válido você gerar durante o período da campanha, maior é a sua premiação. Além do GMV geral, existem premiações extras para quem produz mais vídeos e para quem se dedica às lives." },
+        { "type": "paragraph", "text": "Esta é uma campanha única e válida para todos os creators afiliados, independentemente do foco de conteúdo — tanto para quem trabalha com a linha capilar **Magic Pink** quanto para quem trabalha com a linha core de suplementos e gomas Gummy Original. As regras de elegibilidade, premiação e prazos são as mesmas para os dois grupos, com exceção da lista de produtos autorizados por squad (ver FAQ)." },
+        { "type": "paragraph", "text": "**Quem pode participar**" },
+        { "type": "list", "items": [
+          { "text": "Creators com conta ativa como afiliado no TikTok Shop da Gummy Original", "variant": "check" },
+          { "text": "Creators que fazem parte da Comunidade Oficial da Gummy", "variant": "check" },
+          { "text": "Creators que concordam com todos os termos deste regulamento", "variant": "check" }
+        ]},
+        { "type": "paragraph", "text": "**Como funcionam as premiações**" },
+        { "type": "paragraph", "text": "As premiações são pagas em **PIX** e organizadas em três frentes independentes, que podem ser acumuladas pelo mesmo creator:" },
+        { "type": "list", "items": [
+          { "text": "==GMV Geral== — premiação por faixa de faturamento atingido no período", "variant": "check" },
+          { "text": "==Campanha de Vídeo== — premiação por volume de vídeos inéditos publicados", "variant": "check" },
+          { "text": "==Bônus de Live== — premiação por horas e GMV gerado em transmissões ao vivo", "variant": "check" }
+        ]},
+        {
+          "type": "table",
+          "caption": "Tabela de Premiação — GMV Geral",
+          "headers": ["GMV Geral Atingido", "Premiação em PIX"],
+          "rows": [
+            { "cells": ["R$ 200.000", "R$ 10.000"], "highlight": true },
+            { "cells": ["R$ 150.000", "R$ 7.500"] },
+            { "cells": ["R$ 100.000", "R$ 5.000"] },
+            { "cells": ["R$ 50.000", "R$ 2.500"] },
+            { "cells": ["R$ 20.000", "R$ 1.000"] },
+            { "cells": ["R$ 8.000", "R$ 400"] }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Tabela de Premiação — Campanha de Vídeo",
+          "headers": ["Meta de Vídeos", "GMV Mínimo", "Premiação em PIX"],
+          "rows": [
+            { "cells": ["30 vídeos inéditos", "R$ 2.000 GMV", "R$ 400"] },
+            { "cells": ["50 vídeos inéditos", "R$ 5.000 GMV", "R$ 1.000"], "highlight": true }
+          ],
+          "footnote": "Vídeos repostados não são válidos para nenhuma das metas de vídeo desta tabela."
+        },
+        {
+          "type": "table",
+          "caption": "Tabela de Premiação — Bônus de Live",
+          "headers": ["Meta na Live", "Premiação"],
+          "rows": [
+            { "cells": ["40h+ de live e R$ 2.500 GMV em live", "R$ 300 em PIX"] },
+            { "cells": ["40h+ de live e R$ 5.000 GMV em live", "R$ 500 em PIX"] },
+            { "cells": ["40h+ de live e R$ 10.000 GMV em live", "R$ 800 em PIX"] },
+            { "cells": ["40h+ de live e R$ 25.000 GMV em live", "R$ 1.000 em PIX"], "highlight": true },
+            { "cells": ["Cada live com R$ 1.000+ em GMV", "R$ 100 por live"] },
+            { "cells": ["40h+ de live e R$ 5.000+ em GMV (por live)", "R$ 500 por live"] }
+          ]
+        }
       ]
     },
     {
@@ -44,12 +94,13 @@
       "navLabel": "Elegibilidade",
       "icon": "ShieldCheck",
       "blocks": [
-        { "type": "paragraph", "text": "Para participar da campanha, é necessário:" },
+        { "type": "paragraph", "text": "Para participar da Mega Campanha, o creator deve atender a **todos** os critérios abaixo:" },
         { "type": "list", "items": [
-          { "text": "Possuir uma conta ativa e válida como afiliado na TikTok Shop", "variant": "check" },
-          { "text": "Estar conectado à comunidade oficial da Gummy Original", "variant": "check" },
-          { "text": "Estar de acordo com os termos e condições desta campanha", "variant": "check" }
-        ]}
+          { "text": "Ter conta ativa como afiliado no TikTok Shop da Gummy Original", "variant": "check" },
+          { "text": "Fazer parte da Comunidade Oficial da Gummy Original", "variant": "check" },
+          { "text": "Concordar integralmente com os termos e regras descritos neste regulamento", "variant": "check" }
+        ]},
+        { "type": "note", "text": "O não cumprimento de qualquer um desses critérios resulta na desclassificação automática do creator na campanha." }
       ]
     },
     {
@@ -58,7 +109,9 @@
       "navLabel": "Período",
       "icon": "Calendar",
       "blocks": [
-        { "type": "paragraph", "text": "A campanha será realizada de **11 de Maio de 2026** até **31 de Maio de 2026**, às 23h59 (horário de Brasília)." }
+        { "type": "paragraph", "text": "**Início:** 01/08/2026 às 00h00 (horário de Brasília)" },
+        { "type": "paragraph", "text": "**Encerramento:** 31/08/2026 às 23h59 (horário de Brasília)" },
+        { "type": "note", "text": "A Gummy Original poderá alterar as datas de início, encerramento ou qualquer outra condição da campanha mediante necessidade operacional, sempre comunicando os creators com a maior antecedência possível pelos canais oficiais." }
       ]
     },
     {
@@ -81,13 +134,14 @@
       "navLabel": "Participação",
       "icon": "Video",
       "blocks": [
-        { "type": "paragraph", "text": "Para que as vendas e conteúdos sejam considerados na campanha, é obrigatório:" },
+        { "type": "paragraph", "text": "Para concorrer às premiações, o creator precisa cumprir o checklist abaixo durante todo o período da campanha:" },
         { "type": "list", "items": [
-          { "text": "Marcar corretamente os produtos Gummy nos vídeos", "variant": "check" },
-          { "text": "Utilizar a hashtag oficial ==#GummyOriginal==", "variant": "check" },
-          { "text": "Publicar no mínimo **20 vídeos novos** durante o período da campanha", "variant": "check" }
+          { "text": "Marcar corretamente todos os produtos Gummy Original nos vídeos e lives", "variant": "check" },
+          { "text": "Utilizar a hashtag oficial ==#GummyOriginal== em todas as publicações da campanha", "variant": "check" },
+          { "text": "Publicar no mínimo **30 vídeos inéditos** durante o período oficial da campanha (vídeos repostados não são válidos)", "variant": "check" },
+          { "text": "Garantir que os conteúdos estejam de acordo com as diretrizes da Gummy Original — apenas conteúdos aprovados serão contabilizados", "variant": "check" }
         ]},
-        { "type": "note", "text": "Serão consideradas apenas vendas provenientes de conteúdos que estejam em conformidade com as diretrizes. A Gummy se reserva o direito de desconsiderar conteúdos que não estejam alinhados com a proposta da campanha, mesmo que tenham gerado vendas." }
+        { "type": "note", "text": "Vídeos publicados antes do início oficial da campanha não são contabilizados para as metas de vídeo." }
       ]
     },
     {
@@ -96,13 +150,16 @@
       "navLabel": "Proibições",
       "icon": "AlertTriangle",
       "blocks": [
-        { "type": "danger-list", "footer": "A violação dessas diretrizes poderá resultar na desclassificação do participante.", "items": [
-          { "text": "Inflar artificialmente o GMV por meio de compras próprias ou práticas fraudulentas", "variant": "x" },
-          { "text": "Utilizar múltiplas contas de forma indevida", "variant": "x" },
-          { "text": "Fazer comparação de preço entre canais: Site, Farmácias, etc.", "variant": "x" },
-          { "text": "Falar do preço \"3 por 1\" ou jogar goma no lixo sugerindo que está barato demais", "variant": "x" },
-          { "text": "Divulgar informações falsas, não comprovadas ou não aprovadas pela marca", "variant": "x" },
-          { "text": "Produzir conteúdos que desvalorizem o posicionamento da Gummy Original", "variant": "x" }
+        { "type": "paragraph", "text": "As práticas abaixo são consideradas violações graves e levam à desclassificação imediata do creator, sem direito a premiação:" },
+        { "type": "danger-list", "footer": "Qualquer uma dessas práticas, identificada a qualquer momento durante ou após a campanha, resulta em desclassificação e cancelamento do direito à premiação — mesmo que o creator já tenha atingido uma meta.", "items": [
+          { "text": "Realizar compras próprias para inflar o GMV pessoal", "variant": "x" },
+          { "text": "Qualquer tipo de fraude, simulação ou manipulação de resultados", "variant": "x" },
+          { "text": "Uso de múltiplas contas para acumular resultados ou burlar limites da campanha", "variant": "x" },
+          { "text": "Comparar preços dos produtos Gummy entre diferentes canais de venda", "variant": "x" },
+          { "text": "Afirmar que o produto está \"barato demais\" ou usar linguagem que desvalorize o preço da marca", "variant": "x" },
+          { "text": "Descartar, jogar fora ou depreciar fisicamente o produto em vídeo", "variant": "x" },
+          { "text": "Fazer alegações falsas sobre efeitos, resultados ou composição do produto", "variant": "x" },
+          { "text": "Publicar qualquer conteúdo que desvalorize a marca Gummy Original", "variant": "x" }
         ]}
       ]
     },
@@ -112,13 +169,12 @@
       "navLabel": "Conteúdo",
       "icon": "FileText",
       "blocks": [
-        { "type": "paragraph", "text": "Os participantes devem seguir as seguintes orientações:" },
         { "type": "list", "items": [
-          { "text": "Utilizar exclusivamente informações e alegações oficiais disponíveis em [gummy.com.br](https://gummy.com.br) e materiais enviados na comunidade", "variant": "check" },
-          { "text": "Não realizar alegações médicas, terapêuticas ou relacionadas a doenças", "variant": "x" },
-          { "text": "Não prometer resultados que não estejam comprovados", "variant": "x" }
+          { "text": "Todas as alegações sobre os produtos devem utilizar exclusivamente materiais oficiais fornecidos pela Gummy Original ([gummy.com.br](https://www.gummy.com.br))", "variant": "check" },
+          { "text": "Não são permitidas promessas médicas de nenhuma natureza", "variant": "x" },
+          { "text": "Não são permitidas promessas de cura de doenças ou condições de saúde", "variant": "x" }
         ]},
-        { "type": "note", "text": "A Gummy poderá remover ou desconsiderar conteúdos que não estejam em conformidade com essas diretrizes." }
+        { "type": "note", "text": "Conteúdos que fujam da narrativa oficial da marca poderão ser desconsiderados na apuração da campanha." }
       ]
     },
     {
@@ -128,17 +184,17 @@
       "icon": "CreditCard",
       "blocks": [
         { "type": "list", "items": [
-          { "text": "As comissões geradas pelos vídeos serão pagas diretamente pela plataforma TikTok", "variant": "check" },
-          { "text": "As recompensas da campanha serão pagas em até **35 dias** após o encerramento da campanha", "variant": "check" },
-          { "text": "Para resgatar seu prêmio, preencha até o dia 15/06 o [Formulário para envio do GMV](https://forms.monday.com/forms/ddb13a0cb6b14f33b0fbeb800b67397b?r=use1)", "variant": "check" },
-          { "text": "Ao receber o prêmio, o participante deverá produzir conteúdo com o intuito de motivar outras pessoas", "variant": "warning" },
-          { "text": "É obrigatório que o participante possua dados de pagamento válidos na plataforma", "variant": "check" },
-          { "text": "Prazo para divulgação dos vencedores: **1 semana** após o fim da campanha", "variant": "check" },
-          { "text": "Após a divulgação dos vencedores, o prazo será de **1 semana** para emissão da Nota Fiscal", "variant": "check" },
-          { "text": "A emissão de Nota Fiscal é **obrigatória** para recebimento das recompensas", "variant": "warning" },
-          { "text": "Na ausência de Nota Fiscal válida, o pagamento não será realizado", "variant": "x" },
-          { "text": "Todos os impostos e tributos são de responsabilidade exclusiva do participante", "variant": "check" }
-        ]}
+          { "text": "As comissões da campanha são pagas diretamente pelo TikTok", "variant": "check" },
+          { "text": "As recompensas da Mega Campanha são pagas em até **35 dias** após a validação final dos resultados", "variant": "check" },
+          { "text": "O formulário de resgate deve ser enviado até **13/09/2026**", "variant": "warning" },
+          { "text": "A divulgação dos creators vencedores acontece em até dez dias após o encerramento da campanha (até **10/09/2026**)", "variant": "check" },
+          { "text": "É obrigatória a emissão de **Nota Fiscal** para recebimento da premiação", "variant": "warning" },
+          { "text": "O pagamento fica condicionado ao envio da Nota Fiscal dentro do prazo informado", "variant": "warning" },
+          { "text": "Os impostos incidentes sobre a premiação são de responsabilidade exclusiva do creator", "variant": "check" }
+        ]},
+        { "type": "paragraph", "text": "**Envio de comprovação**" },
+        { "type": "paragraph", "text": "Os creators devem enviar a comprovação de seus resultados (vídeos, lives e GMV) através do [Forms Mega Campanha - Gummy](https://forms.monday.com/forms/ddb13a0cb6b14f33b0fbeb800b67397b?r=use1), até **13/09/2026 às 23h59** (horário de Brasília). Contestações só serão avaliadas se amparadas por comprovação enviada dentro desse prazo." },
+        { "type": "note", "text": "Prazo para contestação: após a divulgação dos ganhadores, os participantes têm 48 horas para solicitar revisão de valores ou informar qualquer divergência, incluindo casos em que a comprovação tenha sido enviada corretamente e o creator não conste na lista de ganhadores. Após esse prazo, os resultados são considerados finais." }
       ]
     },
     {
@@ -147,8 +203,14 @@
       "navLabel": "Uso de Conteúdo",
       "icon": "Share2",
       "blocks": [
-        { "type": "paragraph", "text": "Ao participar da campanha e receber recompensas, o participante autoriza a Gummy a utilizar seus conteúdos para fins de marketing, incluindo veiculação em plataformas de mídia paga, como Meta Ads." },
-        { "type": "paragraph", "text": "Caso o participante não concorde com a utilização de seus conteúdos, deverá informar previamente à equipe responsável." }
+        { "type": "paragraph", "text": "Ao participar da Mega Campanha, o creator autoriza a Gummy Original a utilizar os conteúdos publicados durante o período da campanha para:" },
+        { "type": "list", "items": [
+          { "text": "Campanhas de TikTok Ads", "variant": "check" },
+          { "text": "Campanhas de Meta Ads", "variant": "check" },
+          { "text": "Futuras campanhas de marketing da marca", "variant": "check" },
+          { "text": "Materiais institucionais da Gummy Original", "variant": "check" }
+        ]},
+        { "type": "paragraph", "text": "Caso o creator não concorde com essa utilização, deverá informar a Gummy Original previamente, por escrito, antes do início da campanha." }
       ]
     },
     {
@@ -157,13 +219,47 @@
       "navLabel": "Modificações",
       "icon": "Settings",
       "blocks": [
-        { "type": "paragraph", "text": "A Gummy reserva-se o direito de modificar, suspender ou encerrar a campanha a qualquer momento, conforme necessário." },
-        { "type": "paragraph", "text": "Eventuais alterações serão comunicadas por meio dos canais oficiais da marca." }
+        { "type": "paragraph", "text": "A Gummy Original se reserva o direito de modificar, suspender ou encerrar a Mega Campanha a qualquer momento, sempre que houver necessidade operacional, comunicando os creators participantes pelos canais oficiais." }
+      ]
+    },
+    {
+      "number": "11",
+      "title": "Perguntas Frequentes",
+      "navLabel": "FAQ",
+      "icon": "HelpCircle",
+      "hideNumber": true,
+      "blocks": [
+        { "type": "faq", "items": [
+          { "question": "Quem pode participar da Mega Campanha?", "answer": "Todos os creators afiliados do TikTok Shop da Gummy Original que fazem parte da Comunidade Oficial e concordam com este regulamento." },
+          { "question": "Como o GMV é calculado?", "answer": "O GMV é calculado com base nas vendas de produtos Gummy Original corretamente marcados, realizadas dentro do TikTok Shop durante o período oficial da campanha, de **01/08/2026 a 31/08/2026**." },
+          { "question": "O que acontece com pedidos reembolsados?", "answer": "Pedidos cancelados, devolvidos ou reembolsados são descontados do GMV total do creator antes da apuração final." },
+          { "question": "Posso apagar um vídeo publicado durante a campanha?", "answer": "Não é recomendado. Vídeos apagados antes da validação final podem não ser contabilizados para as metas da campanha." },
+          { "question": "Posso participar com mais de uma conta?", "answer": "Não. É permitida apenas **uma inscrição por CPF**. Contas múltiplas não acumulam resultados e configuram violação das regras." },
+          { "question": "Posso falar sobre outros produtos que não sejam da Gummy nos vídeos da campanha?", "answer": "Os conteúdos da campanha devem manter o foco nos produtos Gummy Original, seguindo a narrativa oficial da marca." },
+          { "question": "Como recebo minha premiação?", "answer": "Após a validação final dos resultados, o creator deve enviar o formulário de resgate dentro do prazo informado e emitir Nota Fiscal para receber o valor em PIX." },
+          { "question": "Quando será divulgado o resultado da campanha?", "answer": "Os vencedores são divulgados em até dez dias após o encerramento oficial da campanha (31/08/2026), ou seja, até **10/09/2026**." },
+          { "question": "Como funciona a emissão da Nota Fiscal?", "answer": "A Nota Fiscal deve ser emitida pelo próprio creator, referente ao valor da premiação recebida, e é condição obrigatória para o pagamento." },
+          { "question": "O que acontece se eu descumprir uma regra da campanha?", "answer": "O creator é desclassificado da campanha e perde o direito a qualquer premiação, mesmo que já tenha atingido uma meta." },
+          { "question": "Vídeos publicados antes do início da campanha contam para a meta?", "answer": "Não. Somente vídeos inéditos, publicados dentro do período oficial (01/08 a 31/08/2026), são contabilizados." },
+          { "question": "Preciso usar a hashtag em todos os vídeos e lives?", "answer": "Sim. A hashtag ==#GummyOriginal== é obrigatória em todos os conteúdos da campanha, sem exceção." },
+          { "question": "As premiações de GMV Geral, Vídeo e Live podem ser acumuladas?", "answer": "Sim. São frentes independentes e o mesmo creator pode ser premiado em mais de uma categoria simultaneamente." },
+          { "question": "Posso comparar o preço da Gummy com o de outras marcas ou canais?", "answer": "Não. Comparações de preço entre canais ou marcas são práticas proibidas e levam à desclassificação." },
+          { "question": "Posso dizer que o produto está \"muito barato\" para chamar atenção?", "answer": "Não. Esse tipo de linguagem desvaloriza o posicionamento da marca e é uma prática não permitida." },
+          { "question": "O que acontece se eu jogar o produto fora em vídeo, mesmo de brincadeira?", "answer": "Esse tipo de conteúdo é proibido por depreciar o produto e a marca, resultando em desclassificação." },
+          { "question": "Posso fazer promessas sobre resultados de saúde ou estética?", "answer": "Não. Promessas médicas, de cura ou de resultados exagerados não são permitidas em nenhuma hipótese." },
+          { "question": "A Gummy pode usar meus vídeos da campanha em anúncios pagos?", "answer": "Sim. Ao participar, o creator autoriza o uso dos conteúdos em TikTok Ads, Meta Ads e materiais institucionais, salvo manifestação contrária prévia por escrito." },
+          { "question": "O período da campanha pode mudar?", "answer": "Sim. A Gummy Original pode ajustar datas ou condições por necessidade operacional, sempre avisando os creators com antecedência pelos canais oficiais." },
+          { "question": "Onde posso consultar este regulamento a qualquer momento?", "answer": "Este é o regulamento oficial da campanha e será enviado diretamente aos creators participantes." },
+          { "question": "O que conta como \"vídeo inédito\" para a meta de 30 vídeos?", "answer": "Conteúdo original, publicado pela primeira vez dentro do período da campanha, com os produtos Gummy corretamente marcados. Vídeos repostados não são válidos." },
+          { "question": "Se eu não atingir nenhuma meta, ainda posso ganhar comissão?", "answer": "Sim. As comissões padrão do TikTok Shop são pagas normalmente pelo TikTok, independente das premiações da Mega Campanha." },
+          { "question": "Faço parte do Squad da linha Magic Pink, posso participar dessa campanha?", "answer": "Sim. Você deve cumprir os mesmos pré-requisitos da campanha, porém deve falar apenas sobre os seguintes produtos e kits: **Shampoo + Condicionador**; **Shampoo + Condicionador + Sérum**; **Sérum**; **Leave-in**; **Sérum + Gummy Hair One**." },
+          { "question": "Como envio a comprovação dos meus resultados?", "answer": "A comprovação de vídeos, lives e GMV deve ser enviada através do [Forms Mega Campanha - Gummy](https://forms.monday.com/forms/ddb13a0cb6b14f33b0fbeb800b67397b?r=use1), até **13/09/2026 às 23h59**. O envio dentro do prazo é o que garante seu direito a contestação, caso haja alguma divergência na apuração final." }
+        ]}
       ]
     }
   ],
   "footer": {
-    "disclaimer": "Ao participar da campanha, você declara estar ciente e de acordo com todos os termos descritos nesta página.",
+    "disclaimer": "Ao participar da Mega Campanha, você declara estar ciente e de acordo com todos os termos descritos neste regulamento.",
     "ctaText": "Entrar na Comunidade Gummy",
     "ctaUrl": "https://chat.whatsapp.com/FVqNk0ZEDOV02jSIa4QkSA",
     "copyright": "© 2026 Gummy Original · Todos os direitos reservados"
