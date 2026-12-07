@@ -1,21 +1,21 @@
 {
   "hero": {
-    "title": "Mega Campanha",
-    "titleHighlight": "Gummy Original — Edição Agosto",
-    "subtitle": "Regulamento oficial da Mega Campanha Gummy Original no TikTok Shop. Quanto mais GMV válido você gerar entre 01 e 31 de agosto, maior a sua premiação em PIX."
+    "title": "Minha Rotina Gummy",
+    "titleHighlight": "Campanha de Dezembro",
+    "subtitle": "De 05 a 31/12, seus vídeos com narrativa valem bônus em dinheiro. Quanto mais vídeos mostrando a Gummy na sua rotina real, mais você pode ganhar."
   },
   "stats": [
     {
       "icon": "Calendar",
       "label": "Período",
-      "value": "01/08 — 31/08",
+      "value": "05/12 — 31/12",
       "sublabel": "2026 · 00h00 até 23h59 (BRT)",
       "highlight": false
     },
     {
       "icon": "Users",
-      "label": "Elegibilidade",
-      "value": "Afiliados TikTok Shop",
+      "label": "Quem participa",
+      "value": "Afiliadas TikTok Shop",
       "sublabel": "Conta ativa + Comunidade Gummy",
       "highlight": false
     },
@@ -23,243 +23,979 @@
       "icon": "Hash",
       "label": "Hashtag Oficial",
       "value": "#GummyOriginal",
-      "sublabel": "Obrigatória em todos os conteúdos",
+      "sublabel": "Com #publi em todos os vídeos",
       "highlight": true
     }
   ],
   "sections": [
     {
       "number": "01",
-      "title": "Visão Geral da Campanha",
-      "navLabel": "Visão Geral",
-      "icon": "Eye",
+      "title": "Como participar",
+      "navLabel": "Como participar",
+      "icon": "ShieldCheck",
       "blocks": [
-        { "type": "paragraph", "text": "A **Mega Campanha Gummy Original — Edição Agosto** é uma iniciativa criada para reconhecer e recompensar os creators afiliados que mais impulsionam as vendas da Gummy Original no TikTok Shop." },
-        { "type": "paragraph", "text": "O funcionamento é simples: quanto mais GMV válido você gerar durante o período da campanha, maior é a sua premiação. Além do GMV geral, existem premiações extras para quem produz mais vídeos e para quem se dedica às lives." },
-        { "type": "paragraph", "text": "Esta é uma campanha única e válida para todos os creators afiliados, independentemente do foco de conteúdo — tanto para quem trabalha com a linha capilar **Magic Pink** quanto para quem trabalha com a linha core de suplementos e gomas Gummy Original. As regras de elegibilidade, premiação e prazos são as mesmas para os dois grupos, com exceção da lista de produtos autorizados por squad (ver FAQ)." },
-        { "type": "paragraph", "text": "**Quem pode participar**" },
-        { "type": "list", "items": [
-          { "text": "Creators com conta ativa como afiliado no TikTok Shop da Gummy Original", "variant": "check" },
-          { "text": "Creators que fazem parte da Comunidade Oficial da Gummy", "variant": "check" },
-          { "text": "Creators que concordam com todos os termos deste regulamento", "variant": "check" }
-        ]},
-        { "type": "paragraph", "text": "**Como funcionam as premiações**" },
-        { "type": "paragraph", "text": "As premiações são pagas em **PIX** e organizadas em três frentes independentes, que podem ser acumuladas pelo mesmo creator:" },
-        { "type": "list", "items": [
-          { "text": "==GMV Geral== — premiação por faixa de faturamento atingido no período", "variant": "check" },
-          { "text": "==Campanha de Vídeo== — premiação por volume de vídeos inéditos publicados", "variant": "check" },
-          { "text": "==Bônus de Live== — premiação por horas e GMV gerado em transmissões ao vivo", "variant": "check" }
-        ]},
         {
-          "type": "table",
-          "caption": "Tabela de Premiação — GMV Geral",
-          "headers": ["GMV Geral Atingido", "Premiação em PIX"],
-          "rows": [
-            { "cells": ["R$ 200.000", "R$ 10.000"], "highlight": true },
-            { "cells": ["R$ 150.000", "R$ 7.500"] },
-            { "cells": ["R$ 100.000", "R$ 5.000"] },
-            { "cells": ["R$ 50.000", "R$ 2.500"] },
-            { "cells": ["R$ 20.000", "R$ 1.000"] },
-            { "cells": ["R$ 8.000", "R$ 400"] }
+          "type": "paragraph",
+          "text": "A participação é voluntária: você escolhe se entra e quanto quer produzir."
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text": "Tenha conta ativa como afiliada no TikTok Shop da Gummy Original.",
+              "variant": "check"
+            },
+            {
+              "text": "Faça parte da Comunidade Oficial da Gummy.",
+              "variant": "check"
+            },
+            {
+              "text": "Preencha o [formulário de autorização de uso de imagem](https://forms.monday.com/forms/38c3600036521c4d6032fea1697da659?r=use1). Só aceitamos vídeos de quem preencheu essa autorização.",
+              "variant": "check"
+            },
+            {
+              "text": "A cada vídeo postado, registre o link no formulário da campanha, com o produto e a narrativa que você usou.",
+              "variant": "check"
+            },
+            {
+              "text": "Esteja de acordo com todas as regras deste documento. Quem não cumpre algum desses itens é desclassificada automaticamente.",
+              "variant": "check"
+            }
           ]
         },
         {
-          "type": "table",
-          "caption": "Tabela de Premiação — Campanha de Vídeo",
-          "headers": ["Meta de Vídeos", "GMV Mínimo", "Premiação em PIX"],
-          "rows": [
-            { "cells": ["30 vídeos inéditos", "R$ 2.000 GMV", "R$ 400"] },
-            { "cells": ["50 vídeos inéditos", "R$ 5.000 GMV", "R$ 1.000"], "highlight": true }
-          ],
-          "footnote": "Vídeos repostados não são válidos para nenhuma das metas de vídeo desta tabela."
-        },
-        {
-          "type": "table",
-          "caption": "Tabela de Premiação — Bônus de Live",
-          "headers": ["Meta na Live", "Premiação"],
-          "rows": [
-            { "cells": ["40h+ de live e R$ 2.500 GMV em live", "R$ 300 em PIX"] },
-            { "cells": ["40h+ de live e R$ 5.000 GMV em live", "R$ 500 em PIX"] },
-            { "cells": ["40h+ de live e R$ 10.000 GMV em live", "R$ 800 em PIX"] },
-            { "cells": ["40h+ de live e R$ 25.000 GMV em live", "R$ 1.000 em PIX"], "highlight": true },
-            { "cells": ["Cada live com R$ 1.000+ em GMV", "R$ 100 por live"] },
-            { "cells": ["40h+ de live e R$ 5.000+ em GMV (por live)", "R$ 500 por live"] }
-          ]
+          "type": "note",
+          "text": "Vídeo que não for registrado no formulário não entra na contagem."
         }
       ]
     },
     {
       "number": "02",
-      "title": "Elegibilidade",
-      "navLabel": "Elegibilidade",
-      "icon": "ShieldCheck",
+      "title": "Produtos da campanha",
+      "navLabel": "Produtos",
+      "icon": "Eye",
       "blocks": [
-        { "type": "paragraph", "text": "Para participar da Mega Campanha, o creator deve atender a **todos** os critérios abaixo:" },
-        { "type": "list", "items": [
-          { "text": "Ter conta ativa como afiliado no TikTok Shop da Gummy Original", "variant": "check" },
-          { "text": "Fazer parte da Comunidade Oficial da Gummy Original", "variant": "check" },
-          { "text": "Concordar integralmente com os termos e regras descritos neste regulamento", "variant": "check" }
-        ]},
-        { "type": "note", "text": "O não cumprimento de qualquer um desses critérios resulta na desclassificação automática do creator na campanha." }
+        {
+          "type": "paragraph",
+          "text": "A campanha é dos produtos individuais abaixo, porém teremos um sprint com os kits, de **19 a 21/12**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Produto",
+            "Sobre o que falar"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "**Hair One**",
+                "Sua rotina de cuidado com o cabelo, com 1 gominha por dia"
+              ]
+            },
+            {
+              "cells": [
+                "**Vinagre de Maçã, nova fórmula com Cromo**",
+                "O que mudou na fórmula, o sabor e a praticidade em relação ao vinagre líquido"
+              ]
+            },
+            {
+              "cells": [
+                "**Gummy Men**",
+                "Cuidado com cabelo, barba e pele na rotina"
+              ]
+            },
+            {
+              "cells": [
+                "**Gummy Night** (Framboesa e Maracujá)",
+                "Seu ritual antes de dormir"
+              ]
+            },
+            {
+              "cells": [
+                "**Creatina**",
+                "Sua rotina de treino, com a creatina em goma e zero açúcar"
+              ]
+            },
+            {
+              "cells": [
+                "**Vitamina C** (pote e pouch)",
+                "Imunidade no dia a dia"
+              ]
+            },
+            {
+              "cells": [
+                "**Vitamina D** (pote e pouch)",
+                "Imunidade, ossos e músculos"
+              ]
+            }
+          ]
+        }
       ]
     },
     {
       "number": "03",
-      "title": "Período da Campanha",
-      "navLabel": "Período",
-      "icon": "Calendar",
+      "title": "Como fazer um vídeo que conta",
+      "navLabel": "Vídeo que conta",
+      "icon": "Video",
       "blocks": [
-        { "type": "paragraph", "text": "**Início:** 01/08/2026 às 00h00 (horário de Brasília)" },
-        { "type": "paragraph", "text": "**Encerramento:** 31/08/2026 às 23h59 (horário de Brasília)" },
-        { "type": "note", "text": "A Gummy Original poderá alterar as datas de início, encerramento ou qualquer outra condição da campanha mediante necessidade operacional, sempre comunicando os creators com a maior antecedência possível pelos canais oficiais." }
+        {
+          "type": "paragraph",
+          "text": "O vídeo entra na campanha quando cumpre **todos** os itens abaixo."
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text": "É um vídeo inédito, feito por você e postado entre **05/12 (00h00) e 31/12 (23h59, horário de Brasília)**. Vídeo repostado não conta.",
+              "variant": "check"
+            },
+            {
+              "text": "Tem um dos produtos da campanha marcado no carrinho.",
+              "variant": "check"
+            },
+            {
+              "text": "Tem pelo menos **20 segundos**.",
+              "variant": "check"
+            },
+            {
+              "text": "Mostra o produto em uso nos **primeiros 5 segundos**: abrindo o pote, pegando a gominha, na sua rotina.",
+              "variant": "check"
+            },
+            {
+              "text": "Segue uma das narrativas abaixo.",
+              "variant": "check"
+            },
+            {
+              "text": "Não fala de preço: nada de valores, \"barato\", \"promoção\" ou \"desconto\". Para fechar, use \"confere no carrinho\".",
+              "variant": "check"
+            },
+            {
+              "text": "Usa só o que pode ser falado sobre cada produto (próxima seção).",
+              "variant": "check"
+            },
+            {
+              "text": "Está marcado como conteúdo comercial (==#publi==) e usa a hashtag oficial ==#GummyOriginal==.",
+              "variant": "check"
+            },
+            {
+              "text": "Está registrado no formulário da campanha.",
+              "variant": "check"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Narrativa",
+            "O que mostrar",
+            "Ideia de começo",
+            "Quando usar"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "**Minha rotina real**",
+                "Em que momento do seu dia a Gummy entra",
+                "\"Meu ritual antes de dormir tem um passo que eu não pulo\"",
+                "Dezembro todo"
+              ]
+            },
+            {
+              "cells": [
+                "**Como eu uso**",
+                "O que é o produto, o que tem na fórmula, quantas gominhas e em que horário",
+                "\"Me perguntaram como eu tomo, então vou mostrar\"",
+                "Dezembro todo"
+              ]
+            },
+            {
+              "cells": [
+                "**Por que goma**",
+                "Sabor, textura e praticidade em vez de cápsula",
+                "\"Eu sempre esquecia de tomar cápsula, até trocar por isso\"",
+                "Dezembro todo"
+              ]
+            },
+            {
+              "cells": [
+                "**Presente de cuidado**",
+                "O produto como presente de Natal ou amigo secreto",
+                "\"Presente de amigo secreto resolvido\"",
+                "05 a 18/12"
+              ]
+            },
+            {
+              "cells": [
+                "**Novos hábitos**",
+                "Começar o ano com uma rotina de autocuidado",
+                "\"Um hábito que eu levo para 2027\"",
+                "26 a 31/12"
+              ]
+            }
+          ],
+          "caption": "As narrativas"
+        },
+        {
+          "type": "note",
+          "text": "Fale sempre de você, em primeira pessoa. Evite perguntas que suponham algo sobre quem assiste, como \"Você está com queda de cabelo?\". Prefira \"Eu queria uma rotina mais simples para o meu cabelo\"."
+        }
       ]
     },
     {
       "number": "04",
-      "title": "Termos Gerais",
-      "navLabel": "Termos Gerais",
-      "icon": "FileText",
+      "title": "O que pode e o que não pode falar",
+      "navLabel": "Pode e não pode",
+      "icon": "AlertTriangle",
       "blocks": [
-        { "type": "list", "items": [
-          { "text": "A campanha é válida exclusivamente para vendas realizadas dentro da TikTok Shop", "variant": "check" },
-          { "text": "O GMV (Volume Bruto de Mercadorias) será calculado com base nas vendas válidas durante o período da campanha", "variant": "check" },
-          { "text": "Pedidos cancelados, devolvidos ou reembolsados serão automaticamente descontados do GMV total", "variant": "warning" },
-          { "text": "A apuração final dos resultados será realizada pela Gummy, que possui total critério sobre validação e classificação", "variant": "check" }
-        ]}
+        {
+          "type": "paragraph",
+          "text": "Vídeo com alegação proibida é removido pela plataforma e não conta para a campanha. Na dúvida, fale da sua rotina e não do resultado."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Produto",
+            "Pode falar",
+            "Não pode falar"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "**Hair One**",
+                "Tem biotina, B5 e B6; ajuda no fortalecimento e no crescimento saudável dos fios; 1 gominha por dia",
+                "\"Parou minha queda\", resultado com prazo"
+              ]
+            },
+            {
+              "cells": [
+                "**Vinagre de Maçã com Cromo - Nova Fórmula**",
+                "A fórmula agora tem cromo; sabor; praticidade em relação ao vinagre líquido; faz parte da rotina",
+                "Emagrecer, gordura, medidas, saciedade, vontade de doce, açúcar no sangue, colesterol"
+              ]
+            },
+            {
+              "cells": [
+                "**Gummy Men**",
+                "Cuidado com cabelo, barba e pele",
+                "\"Barba cheia em X semanas\""
+              ]
+            },
+            {
+              "cells": [
+                "**Gummy Night**",
+                "Tem melatonina; faz parte da rotina antes de dormir; contribui para a qualidade do sono",
+                "Tratar insônia. Sempre diga que não é indicado para gestantes, lactantes e menores de 19 anos"
+              ]
+            },
+            {
+              "cells": [
+                "**Creatina**",
+                "Creatina em goma; 3 gomas por dia, antes ou durante o treino; zero açúcar",
+                "Ganho de massa ou de peso com números ou prazo. Sempre diga que não é indicada para menores de 19 anos, gestantes e lactantes"
+              ]
+            },
+            {
+              "cells": [
+                "**Vitamina C** (Pote e Pouch)",
+                "Contribui para a imunidade e a absorção de ferro",
+                "\"Nunca mais fiquei doente\""
+              ]
+            },
+            {
+              "cells": [
+                "**Vitamina D** (Pote e Pouch)",
+                "Contribui para a imunidade e para ossos e músculos",
+                "Prevenir doenças"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Proibido em qualquer vídeo**"
+        },
+        {
+          "type": "danger-list",
+          "items": [
+            {
+              "text": "Falar de peso, emagrecimento, barriga ou medidas.",
+              "variant": "x"
+            },
+            {
+              "text": "Antes e depois.",
+              "variant": "x"
+            },
+            {
+              "text": "Prometer resultado ou prazo (\"em 3 dias\", \"na primeira semana\").",
+              "variant": "x"
+            },
+            {
+              "text": "Dizer que cura, trata ou previne doença, ou comparar com remédio.",
+              "variant": "x"
+            },
+            {
+              "text": "Falar de preço, desconto ou comparar com outras lojas.",
+              "variant": "x"
+            }
+          ]
+        }
       ]
     },
     {
       "number": "05",
-      "title": "Regras de Participação",
-      "navLabel": "Participação",
-      "icon": "Video",
+      "title": "Como você ganha com vídeos",
+      "navLabel": "Ganhos com vídeo",
+      "icon": "Trophy",
       "blocks": [
-        { "type": "paragraph", "text": "Para concorrer às premiações, o creator precisa cumprir o checklist abaixo durante todo o período da campanha:" },
-        { "type": "list", "items": [
-          { "text": "Marcar corretamente todos os produtos Gummy Original nos vídeos e lives", "variant": "check" },
-          { "text": "Utilizar a hashtag oficial ==#GummyOriginal== em todas as publicações da campanha", "variant": "check" },
-          { "text": "Publicar no mínimo **30 vídeos inéditos** durante o período oficial da campanha (vídeos repostados não são válidos)", "variant": "check" },
-          { "text": "Garantir que os conteúdos estejam de acordo com as diretrizes da Gummy Original — apenas conteúdos aprovados serão contabilizados", "variant": "check" }
-        ]},
-        { "type": "note", "text": "Vídeos publicados antes do início oficial da campanha não são contabilizados para as metas de vídeo." }
+        {
+          "type": "paragraph",
+          "text": "São quatro jeitos de ganhar com vídeo, e eles se somam. Em todos, conta só o vídeo narrativo aprovado e a venda válida, ou seja, sem reembolso nem cancelamento."
+        },
+        {
+          "type": "paragraph",
+          "text": "**1. Escada do mês:** você recebe pela faixa mais alta que atingir até 31/12."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Vídeos narrativos",
+            "Vendas válidas desses vídeos",
+            "Bônus"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "5",
+                "R$ 300",
+                "R$ 30"
+              ]
+            },
+            {
+              "cells": [
+                "10",
+                "R$ 1.000",
+                "R$ 100"
+              ]
+            },
+            {
+              "cells": [
+                "15",
+                "R$ 3.000",
+                "R$ 250"
+              ]
+            },
+            {
+              "cells": [
+                "20",
+                "R$ 8.000",
+                "R$ 600"
+              ]
+            },
+            {
+              "cells": [
+                "25",
+                "R$ 20.000",
+                "R$ 1.500"
+              ]
+            },
+            {
+              "cells": [
+                "30",
+                "R$ 50.000",
+                "R$ 3.500"
+              ]
+            },
+            {
+              "cells": [
+                "30",
+                "R$ 100.000",
+                "R$ 7.000"
+              ],
+              "highlight": true
+            }
+          ],
+          "caption": "Escada do mês"
+        },
+        {
+          "type": "paragraph",
+          "text": "**2. Bônus de volume:** para quem vai além da escada. Vale a faixa mais alta."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Vídeos narrativos",
+            "Vendas válidas mínimas",
+            "Bônus"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "50",
+                "R$ 1.000",
+                "R$ 200"
+              ]
+            },
+            {
+              "cells": [
+                "80",
+                "R$ 2.000",
+                "R$ 400"
+              ],
+              "highlight": true
+            }
+          ],
+          "caption": "Bônus de volume"
+        },
+        {
+          "type": "paragraph",
+          "text": "**3. Bônus por vídeo:** cada vídeo narrativo que chegar a **20 pedidos válidos** rende **R$ 50**. Valem até 10 vídeos por creator."
+        },
+        {
+          "type": "paragraph",
+          "text": "**4. Top 10 em volume:** as 10 creators com mais vídeos narrativos aprovados no mês recebem **R$ 150** cada. Em caso de empate, ganha quem vendeu mais. O ranking parcial sai toda segunda no grupo."
+        },
+        {
+          "type": "note",
+          "text": "**Top 5 Narrativas:** além disso, os 5 melhores vídeos do mês ganham **R$ 500** cada. Avaliamos o começo do vídeo, a clareza sobre o produto, a autenticidade e o respeito às regras."
+        }
       ]
     },
     {
       "number": "06",
-      "title": "Práticas Não Permitidas",
-      "navLabel": "Proibições",
-      "icon": "AlertTriangle",
+      "title": "Sprints",
+      "navLabel": "Sprints",
+      "icon": "Calendar",
       "blocks": [
-        { "type": "paragraph", "text": "As práticas abaixo são consideradas violações graves e levam à desclassificação imediata do creator, sem direito a premiação:" },
-        { "type": "danger-list", "footer": "Qualquer uma dessas práticas, identificada a qualquer momento durante ou após a campanha, resulta em desclassificação e cancelamento do direito à premiação — mesmo que o creator já tenha atingido uma meta.", "items": [
-          { "text": "Realizar compras próprias para inflar o GMV pessoal", "variant": "x" },
-          { "text": "Qualquer tipo de fraude, simulação ou manipulação de resultados", "variant": "x" },
-          { "text": "Uso de múltiplas contas para acumular resultados ou burlar limites da campanha", "variant": "x" },
-          { "text": "Comparar preços dos produtos Gummy entre diferentes canais de venda", "variant": "x" },
-          { "text": "Afirmar que o produto está \"barato demais\" ou usar linguagem que desvalorize o preço da marca", "variant": "x" },
-          { "text": "Descartar, jogar fora ou depreciar fisicamente o produto em vídeo", "variant": "x" },
-          { "text": "Fazer alegações falsas sobre efeitos, resultados ou composição do produto", "variant": "x" },
-          { "text": "Publicar qualquer conteúdo que desvalorize a marca Gummy Original", "variant": "x" }
-        ]}
+        {
+          "type": "paragraph",
+          "text": "Sprints são janelas curtas com bônus extra, que se somam ao que você já ganha no mês."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Sprint",
+            "O que fazer na janela",
+            "Datas"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "**Lançamento Vinagre de Maçã com Cromo - Nova Fórmula**",
+                "Mínimo de 5 vídeos narrativos do novo Vinagre de Maçã com Cromo",
+                "13 a 15/12"
+              ]
+            },
+            {
+              "cells": [
+                "**Kits de Natal**",
+                "Mínimo de 5 vídeos narrativos de kit, com o kit no carrinho",
+                "19 a 21/12"
+              ]
+            },
+            {
+              "cells": [
+                "**Ano Novo, Nova Rotina**",
+                "Mínimo de 5 vídeos narrativos de qualquer produto da campanha, com a narrativa de novos hábitos",
+                "26 a 28/12"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Vendas válidas",
+            "Bônus"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "R$ 300",
+                "R$ 100"
+              ]
+            },
+            {
+              "cells": [
+                "R$ 1.000",
+                "R$ 250"
+              ]
+            },
+            {
+              "cells": [
+                "R$ 3.000",
+                "R$ 600"
+              ],
+              "highlight": true
+            }
+          ],
+          "caption": "Bônus de vídeo nos sprints de Lançamento e de Ano Novo (vendas válidas na janela)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Vendas válidas de kits",
+            "Bônus"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "R$ 500",
+                "R$ 120"
+              ]
+            },
+            {
+              "cells": [
+                "R$ 1.500",
+                "R$ 300"
+              ]
+            },
+            {
+              "cells": [
+                "R$ 4.000",
+                "R$ 700"
+              ],
+              "highlight": true
+            }
+          ],
+          "caption": "Bônus de vídeo no Sprint de Kits (vendas válidas de kits na janela)"
+        },
+        {
+          "type": "note",
+          "text": "**Narrativas do Sprint de Kits:** \"Abrindo o kit\" (os 3 potes, para que serve cada um e como combinar) e \"Presente de cuidado\". Não prometa entrega antes do Natal, porque o prazo depende do frete e da região."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Detalhes**"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text": "No Sprint de Lançamento, vendas de vídeos narrativos do produto postados antes da janela também contam, desde que a venda aconteça entre 13 e 15/12.",
+              "variant": "check"
+            },
+            {
+              "text": "No Sprint de Ano Novo, as vendas dos vídeos postados na janela continuam contando até **04/01**.",
+              "variant": "check"
+            },
+            {
+              "text": "Vídeos de kit só contam no Sprint de Kits.",
+              "variant": "check"
+            }
+          ]
+        }
       ]
     },
     {
       "number": "07",
-      "title": "Diretrizes de Conteúdo",
-      "navLabel": "Conteúdo",
-      "icon": "FileText",
+      "title": "Bônus de live",
+      "navLabel": "Bônus de live",
+      "icon": "Radio",
       "blocks": [
-        { "type": "list", "items": [
-          { "text": "Todas as alegações sobre os produtos devem utilizar exclusivamente materiais oficiais fornecidos pela Gummy Original ([gummy.com.br](https://www.gummy.com.br))", "variant": "check" },
-          { "text": "Não são permitidas promessas médicas de nenhuma natureza", "variant": "x" },
-          { "text": "Não são permitidas promessas de cura de doenças ou condições de saúde", "variant": "x" }
-        ]},
-        { "type": "note", "text": "Conteúdos que fujam da narrativa oficial da marca poderão ser desconsiderados na apuração da campanha." }
+        {
+          "type": "paragraph",
+          "text": "Na live, contam as vendas válidas de todos os produtos Gummy, individuais e kits. Os bônus de live se somam aos de vídeo."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Horas no mês",
+            "Vendas válidas em live",
+            "Bônus"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "20h",
+                "R$ 2.000",
+                "R$ 120"
+              ]
+            },
+            {
+              "cells": [
+                "40h",
+                "R$ 6.000",
+                "R$ 360"
+              ]
+            },
+            {
+              "cells": [
+                "70h",
+                "R$ 15.000",
+                "R$ 900"
+              ],
+              "highlight": true
+            }
+          ],
+          "caption": "Horas de live no mês (conta só live de 1 hora ou mais com pelo menos 1 pedido válido)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Vendas válidas na live",
+            "Bônus"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "R$ 2.000",
+                "R$ 120"
+              ]
+            },
+            {
+              "cells": [
+                "R$ 5.000",
+                "R$ 300"
+              ]
+            },
+            {
+              "cells": [
+                "R$ 10.000",
+                "R$ 600"
+              ],
+              "highlight": true
+            }
+          ],
+          "caption": "Bônus por live (vale a faixa mais alta de cada live; até 8 lives premiadas no mês)"
+        },
+        {
+          "type": "note",
+          "text": "**Live nos sprints de Lançamento e de Ano Novo:** live de 2 horas ou mais com R$ 1.500 ou mais em vendas válidas rende **+ R$ 150**, no máximo 1 por dia."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Regras da live**"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text": "Seguir o Playbook de Lives da Gummy.",
+              "variant": "check"
+            },
+            {
+              "text": "Ter pelo menos um momento \"como eu uso\" em cada live: o que é o produto, como usar e para que serve.",
+              "variant": "check"
+            },
+            {
+              "text": "Não comparar preço com outras lojas e não inventar escassez (\"últimas unidades\" sem ser verdade).",
+              "variant": "check"
+            },
+            {
+              "text": "As mesmas regras do que pode e não pode falar dos vídeos.",
+              "variant": "check"
+            },
+            {
+              "text": "Se você recortar um trecho da live que siga as regras de vídeo narrativo e postar como vídeo, ele conta como vídeo.",
+              "variant": "check"
+            }
+          ]
+        }
       ]
     },
     {
       "number": "08",
-      "title": "Condições de Pagamento",
-      "navLabel": "Pagamento",
-      "icon": "CreditCard",
+      "title": "Calendário",
+      "navLabel": "Calendário",
+      "icon": "Calendar",
       "blocks": [
-        { "type": "list", "items": [
-          { "text": "As comissões da campanha são pagas diretamente pelo TikTok", "variant": "check" },
-          { "text": "As recompensas da Mega Campanha são pagas em até **35 dias** após a validação final dos resultados", "variant": "check" },
-          { "text": "O formulário de resgate deve ser enviado até **13/09/2026**", "variant": "warning" },
-          { "text": "A divulgação dos creators vencedores acontece em até dez dias após o encerramento da campanha (até **10/09/2026**)", "variant": "check" },
-          { "text": "É obrigatória a emissão de **Nota Fiscal** para recebimento da premiação", "variant": "warning" },
-          { "text": "O pagamento fica condicionado ao envio da Nota Fiscal dentro do prazo informado", "variant": "warning" },
-          { "text": "Os impostos incidentes sobre a premiação são de responsabilidade exclusiva do creator", "variant": "check" }
-        ]},
-        { "type": "paragraph", "text": "**Envio de comprovação**" },
-        { "type": "paragraph", "text": "Os creators devem enviar a comprovação de seus resultados (vídeos, lives e GMV) através do [Forms Mega Campanha - Gummy](https://forms.monday.com/forms/ddb13a0cb6b14f33b0fbeb800b67397b?r=use1), até **13/09/2026 às 23h59** (horário de Brasília). Contestações só serão avaliadas se amparadas por comprovação enviada dentro desse prazo." },
-        { "type": "note", "text": "Prazo para contestação: após a divulgação dos ganhadores, os participantes têm 48 horas para solicitar revisão de valores ou informar qualquer divergência, incluindo casos em que a comprovação tenha sido enviada corretamente e o creator não conste na lista de ganhadores. Após esse prazo, os resultados são considerados finais." }
+        {
+          "type": "table",
+          "headers": [
+            "O que acontece",
+            "Data"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Começa a campanha",
+                "05/12, 00h00"
+              ]
+            },
+            {
+              "cells": [
+                "Ranking parcial e destaques no grupo",
+                "toda segunda"
+              ]
+            },
+            {
+              "cells": [
+                "Sprint de Lançamento: Vinagre de Maçã com Cromo",
+                "13 a 15/12"
+              ]
+            },
+            {
+              "cells": [
+                "Narrativa \"Presente de cuidado\"",
+                "05 a 18/12"
+              ]
+            },
+            {
+              "cells": [
+                "Sprint de Kits de Natal",
+                "19 a 21/12"
+              ]
+            },
+            {
+              "cells": [
+                "Sprint Ano Novo, Nova Rotina",
+                "26 a 28/12"
+              ]
+            },
+            {
+              "cells": [
+                "Narrativa \"Novos hábitos\"",
+                "26 a 31/12"
+              ]
+            },
+            {
+              "cells": [
+                "Fim da campanha e último minuto para postar",
+                "31/12, 23h59"
+              ]
+            },
+            {
+              "cells": [
+                "Último dia de vendas dos vídeos do Sprint de Ano Novo",
+                "04/01"
+              ]
+            },
+            {
+              "cells": [
+                "Divulgação das vencedoras, Top 5 e Top 10",
+                "até 15/01"
+              ]
+            },
+            {
+              "cells": [
+                "Prazo para contestação",
+                "48h após a divulgação"
+              ]
+            },
+            {
+              "cells": [
+                "Envio da comprovação e do formulário de resgate",
+                "até 20/01, 23h59"
+              ]
+            },
+            {
+              "cells": [
+                "Pagamento em PIX, com Nota Fiscal",
+                "até 35 dias após a validação final"
+              ]
+            }
+          ]
+        }
       ]
     },
     {
       "number": "09",
-      "title": "Utilização de Conteúdo",
-      "navLabel": "Uso de Conteúdo",
-      "icon": "Share2",
+      "title": "Regras gerais",
+      "navLabel": "Regras gerais",
+      "icon": "FileText",
       "blocks": [
-        { "type": "paragraph", "text": "Ao participar da Mega Campanha, o creator autoriza a Gummy Original a utilizar os conteúdos publicados durante o período da campanha para:" },
-        { "type": "list", "items": [
-          { "text": "Campanhas de TikTok Ads", "variant": "check" },
-          { "text": "Campanhas de Meta Ads", "variant": "check" },
-          { "text": "Futuras campanhas de marketing da marca", "variant": "check" },
-          { "text": "Materiais institucionais da Gummy Original", "variant": "check" }
-        ]},
-        { "type": "paragraph", "text": "Caso o creator não concorde com essa utilização, deverá informar a Gummy Original previamente, por escrito, antes do início da campanha." }
+        {
+          "type": "paragraph",
+          "text": "**Período:** de 05/12/2026 às 00h00 até 31/12/2026 às 23h59 (horário de Brasília). As vendas dos vídeos do Sprint de Ano Novo contam até 04/01/2027."
+        },
+        {
+          "type": "note",
+          "text": "A Gummy pode alterar datas ou condições por necessidade operacional, sempre avisando nos canais oficiais com a maior antecedência possível."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Apuração**"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text": "Vale só venda feita dentro do TikTok Shop.",
+              "variant": "check"
+            },
+            {
+              "text": "O GMV é calculado com as vendas válidas do período. Pedidos cancelados, devolvidos ou reembolsados são descontados automaticamente.",
+              "variant": "check"
+            },
+            {
+              "text": "Se a sua taxa de reembolso no mês passar de **15%**, os bônus da campanha não são pagos.",
+              "variant": "check"
+            },
+            {
+              "text": "A apuração final é feita pela Gummy, que tem total critério sobre validação e classificação.",
+              "variant": "check"
+            },
+            {
+              "text": "Antes do pagamento, a equipe confere os vídeos de quem vai receber. Vídeo fora das regras ou removido pela plataforma sai da contagem.",
+              "variant": "check"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Práticas não permitidas**"
+        },
+        {
+          "type": "danger-list",
+          "items": [
+            {
+              "text": "Fazer compras próprias para aumentar o seu GMV.",
+              "variant": "x"
+            },
+            {
+              "text": "Qualquer fraude, simulação ou manipulação de resultados.",
+              "variant": "x"
+            },
+            {
+              "text": "Usar mais de uma conta para somar resultados ou burlar limites.",
+              "variant": "x"
+            },
+            {
+              "text": "Comparar o preço da Gummy entre canais de venda.",
+              "variant": "x"
+            },
+            {
+              "text": "Dizer que o produto está \"barato demais\" ou usar linguagem que desvalorize o preço da marca.",
+              "variant": "x"
+            },
+            {
+              "text": "Jogar fora, descartar ou depreciar o produto em vídeo, mesmo de brincadeira.",
+              "variant": "x"
+            },
+            {
+              "text": "Fazer alegações falsas sobre efeitos, resultados ou composição.",
+              "variant": "x"
+            },
+            {
+              "text": "Publicar conteúdo que desvalorize a marca.",
+              "variant": "x"
+            }
+          ],
+          "footer": "Essas práticas levam à desclassificação imediata, sem direito a premiação, mesmo que a meta já tenha sido atingida."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Conteúdo:** todas as alegações sobre os produtos devem usar só materiais oficiais da Gummy ([gummy.com.br](https://www.gummy.com.br)). Não são permitidas promessas médicas nem de cura. Conteúdos fora da narrativa oficial podem ser desconsiderados na apuração."
+        }
       ]
     },
     {
       "number": "10",
-      "title": "Modificações e Encerramento",
-      "navLabel": "Modificações",
-      "icon": "Settings",
+      "title": "Pagamento",
+      "navLabel": "Pagamento",
+      "icon": "CreditCard",
       "blocks": [
-        { "type": "paragraph", "text": "A Gummy Original se reserva o direito de modificar, suspender ou encerrar a Mega Campanha a qualquer momento, sempre que houver necessidade operacional, comunicando os creators participantes pelos canais oficiais." }
+        {
+          "type": "list",
+          "items": [
+            {
+              "text": "A comissão de afiliada continua sendo paga diretamente pelo TikTok. Os bônus da campanha são extras, pagos em **PIX**.",
+              "variant": "check"
+            },
+            {
+              "text": "A divulgação das vencedoras sai até **15/01/2027**.",
+              "variant": "check"
+            },
+            {
+              "text": "Envie a comprovação dos seus resultados (vídeos, lives e GMV) e o formulário de resgate até **20/01/2027 às 23h59** (horário de Brasília).",
+              "variant": "check"
+            },
+            {
+              "text": "A emissão de **Nota Fiscal** é obrigatória, e o pagamento depende do envio da nota no prazo informado.",
+              "variant": "check"
+            },
+            {
+              "text": "Os impostos sobre a premiação são de responsabilidade da creator.",
+              "variant": "check"
+            },
+            {
+              "text": "O pagamento é feito em até **35 dias** após a validação final dos resultados.",
+              "variant": "check"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "text": "**Contestação:** depois da divulgação, você tem 48 horas para pedir revisão de valores ou informar divergência, inclusive se enviou a comprovação e não está na lista. Contestações só são avaliadas com comprovação enviada no prazo. Depois disso, os resultados são finais."
+        }
       ]
     },
     {
       "number": "11",
-      "title": "Perguntas Frequentes",
-      "navLabel": "FAQ",
-      "icon": "HelpCircle",
-      "hideNumber": true,
+      "title": "Uso do conteúdo e mudanças",
+      "navLabel": "Uso e mudanças",
+      "icon": "Share2",
       "blocks": [
-        { "type": "faq", "items": [
-          { "question": "Quem pode participar da Mega Campanha?", "answer": "Todos os creators afiliados do TikTok Shop da Gummy Original que fazem parte da Comunidade Oficial e concordam com este regulamento." },
-          { "question": "Como o GMV é calculado?", "answer": "O GMV é calculado com base nas vendas de produtos Gummy Original corretamente marcados, realizadas dentro do TikTok Shop durante o período oficial da campanha, de **01/08/2026 a 31/08/2026**." },
-          { "question": "O que acontece com pedidos reembolsados?", "answer": "Pedidos cancelados, devolvidos ou reembolsados são descontados do GMV total do creator antes da apuração final." },
-          { "question": "Posso apagar um vídeo publicado durante a campanha?", "answer": "Não é recomendado. Vídeos apagados antes da validação final podem não ser contabilizados para as metas da campanha." },
-          { "question": "Posso participar com mais de uma conta?", "answer": "Não. É permitida apenas **uma inscrição por CPF**. Contas múltiplas não acumulam resultados e configuram violação das regras." },
-          { "question": "Posso falar sobre outros produtos que não sejam da Gummy nos vídeos da campanha?", "answer": "Os conteúdos da campanha devem manter o foco nos produtos Gummy Original, seguindo a narrativa oficial da marca." },
-          { "question": "Como recebo minha premiação?", "answer": "Após a validação final dos resultados, o creator deve enviar o formulário de resgate dentro do prazo informado e emitir Nota Fiscal para receber o valor em PIX." },
-          { "question": "Quando será divulgado o resultado da campanha?", "answer": "Os vencedores são divulgados em até dez dias após o encerramento oficial da campanha (31/08/2026), ou seja, até **10/09/2026**." },
-          { "question": "Como funciona a emissão da Nota Fiscal?", "answer": "A Nota Fiscal deve ser emitida pelo próprio creator, referente ao valor da premiação recebida, e é condição obrigatória para o pagamento." },
-          { "question": "O que acontece se eu descumprir uma regra da campanha?", "answer": "O creator é desclassificado da campanha e perde o direito a qualquer premiação, mesmo que já tenha atingido uma meta." },
-          { "question": "Vídeos publicados antes do início da campanha contam para a meta?", "answer": "Não. Somente vídeos inéditos, publicados dentro do período oficial (01/08 a 31/08/2026), são contabilizados." },
-          { "question": "Preciso usar a hashtag em todos os vídeos e lives?", "answer": "Sim. A hashtag ==#GummyOriginal== é obrigatória em todos os conteúdos da campanha, sem exceção." },
-          { "question": "As premiações de GMV Geral, Vídeo e Live podem ser acumuladas?", "answer": "Sim. São frentes independentes e o mesmo creator pode ser premiado em mais de uma categoria simultaneamente." },
-          { "question": "Posso comparar o preço da Gummy com o de outras marcas ou canais?", "answer": "Não. Comparações de preço entre canais ou marcas são práticas proibidas e levam à desclassificação." },
-          { "question": "Posso dizer que o produto está \"muito barato\" para chamar atenção?", "answer": "Não. Esse tipo de linguagem desvaloriza o posicionamento da marca e é uma prática não permitida." },
-          { "question": "O que acontece se eu jogar o produto fora em vídeo, mesmo de brincadeira?", "answer": "Esse tipo de conteúdo é proibido por depreciar o produto e a marca, resultando em desclassificação." },
-          { "question": "Posso fazer promessas sobre resultados de saúde ou estética?", "answer": "Não. Promessas médicas, de cura ou de resultados exagerados não são permitidas em nenhuma hipótese." },
-          { "question": "A Gummy pode usar meus vídeos da campanha em anúncios pagos?", "answer": "Sim. Ao participar, o creator autoriza o uso dos conteúdos em TikTok Ads, Meta Ads e materiais institucionais, salvo manifestação contrária prévia por escrito." },
-          { "question": "O período da campanha pode mudar?", "answer": "Sim. A Gummy Original pode ajustar datas ou condições por necessidade operacional, sempre avisando os creators com antecedência pelos canais oficiais." },
-          { "question": "Onde posso consultar este regulamento a qualquer momento?", "answer": "Este é o regulamento oficial da campanha e será enviado diretamente aos creators participantes." },
-          { "question": "O que conta como \"vídeo inédito\" para a meta de 30 vídeos?", "answer": "Conteúdo original, publicado pela primeira vez dentro do período da campanha, com os produtos Gummy corretamente marcados. Vídeos repostados não são válidos." },
-          { "question": "Se eu não atingir nenhuma meta, ainda posso ganhar comissão?", "answer": "Sim. As comissões padrão do TikTok Shop são pagas normalmente pelo TikTok, independente das premiações da Mega Campanha." },
-          { "question": "Faço parte do Squad da linha Magic Pink, posso participar dessa campanha?", "answer": "Sim. Você deve cumprir os mesmos pré-requisitos da campanha, porém deve falar apenas sobre os seguintes produtos e kits: **Shampoo + Condicionador**; **Shampoo + Condicionador + Sérum**; **Sérum**; **Leave-in**; **Sérum + Gummy Hair One**." },
-          { "question": "Como envio a comprovação dos meus resultados?", "answer": "A comprovação de vídeos, lives e GMV deve ser enviada através do [Forms Mega Campanha - Gummy](https://forms.monday.com/forms/ddb13a0cb6b14f33b0fbeb800b67397b?r=use1), até **13/09/2026 às 23h59**. O envio dentro do prazo é o que garante seu direito a contestação, caso haja alguma divergência na apuração final." }
-        ]}
+        {
+          "type": "paragraph",
+          "text": "**Uso do conteúdo:** ao participar, você autoriza a Gummy Original a usar os conteúdos publicados durante a campanha em TikTok Ads, Meta Ads, futuras campanhas de marketing e materiais institucionais. Se não concordar, avise a Gummy por escrito antes do início da campanha."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Mudanças na campanha:** a Gummy Original pode modificar, suspender ou encerrar a campanha a qualquer momento por necessidade operacional, avisando as participantes pelos canais oficiais."
+        },
+        {
+          "type": "note",
+          "text": "Ao participar, você declara estar ciente e de acordo com todas as regras deste documento."
+        }
+      ]
+    },
+    {
+      "number": "12",
+      "title": "Dúvidas frequentes",
+      "navLabel": "Dúvidas",
+      "icon": "HelpCircle",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "question": "Meus vídeos antigos contam?",
+              "answer": "Não. Só contam vídeos novos, postados entre 05 e 31/12."
+            },
+            {
+              "question": "Posso falar o preço no vídeo?",
+              "answer": "Não. O vídeo que fala de preço não conta para a campanha. Use \"confere no carrinho\"."
+            },
+            {
+              "question": "Os bônus se somam?",
+              "answer": "Sim. Escada, volume, por vídeo, Top 10, Top 5, sprints e live se somam. Dentro da escada e do bônus de volume, vale só a faixa mais alta."
+            },
+            {
+              "question": "Vídeo de kit conta?",
+              "answer": "Só no Sprint de Kits, de 19 a 21/12. Na live, kits contam o mês todo."
+            },
+            {
+              "question": "Preciso postar todo dia?",
+              "answer": "Não. Você escolhe seu ritmo. As faixas mostram quantos vídeos valem cada bônus."
+            },
+            {
+              "question": "Preciso emitir Nota Fiscal?",
+              "answer": "Sim. A Nota Fiscal é obrigatória para receber a premiação, e os impostos são de responsabilidade da creator."
+            },
+            {
+              "question": "Como recebo?",
+              "answer": "Envie a comprovação e o formulário de resgate até 20/01. O pagamento sai em PIX em até 35 dias após a validação final."
+            },
+            {
+              "question": "A Gummy pode usar meus vídeos em anúncios?",
+              "answer": "Sim. Ao participar, você autoriza o uso em TikTok Ads, Meta Ads, campanhas e materiais da marca. Se não concordar, avise por escrito antes de 05/12."
+            },
+            {
+              "question": "Se eu não bater nenhuma faixa, ainda ganho comissão?",
+              "answer": "Sim. A comissão de afiliada é paga normalmente pelo TikTok."
+            },
+            {
+              "question": "Onde tiro dúvidas?",
+              "answer": "No grupo oficial da comunidade, com a equipe Gummy."
+            }
+          ]
+        }
       ]
     }
   ],
   "footer": {
-    "disclaimer": "Ao participar da Mega Campanha, você declara estar ciente e de acordo com todos os termos descritos neste regulamento.",
+    "disclaimer": "Ao participar da campanha Minha Rotina Gummy, você declara estar ciente e de acordo com todas as regras deste documento.",
     "ctaText": "Entrar na Comunidade Gummy",
     "ctaUrl": "https://chat.whatsapp.com/FVqNk0ZEDOV02jSIa4QkSA",
     "copyright": "© 2026 Gummy Original · Todos os direitos reservados"

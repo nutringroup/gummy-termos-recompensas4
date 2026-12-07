@@ -111,7 +111,11 @@ function renderBlock(block: ContentBlock, idx: number) {
           )}
         </div>
       );
-    case "table":
+    case "table": {
+      // Última coluna em destaque (direita + negrito) só quando é valor curto, tipo "R$ 300".
+      const valueCol =
+        block.headers.length > 1 &&
+        block.rows.every((r) => (r.cells[r.cells.length - 1] ?? "").length <= 24);
       return (
         <div key={idx} className="space-y-2">
           {block.caption && (
@@ -129,7 +133,7 @@ function renderBlock(block: ContentBlock, idx: number) {
                         key={i}
                         scope="col"
                         className={`px-3 sm:px-4 py-3 font-semibold text-accent-foreground text-[11px] sm:text-xs uppercase tracking-wide ${
-                          i === block.headers.length - 1 && block.headers.length > 1
+                          valueCol && i === block.headers.length - 1
                             ? "text-right"
                             : "text-left"
                         }`}
@@ -146,7 +150,7 @@ function renderBlock(block: ContentBlock, idx: number) {
                       className={`border-t border-border ${row.highlight ? "bg-gummy-warm-bg" : ""}`}
                     >
                       {row.cells.map((cell, j) => {
-                        const isLast = j === row.cells.length - 1 && row.cells.length > 1;
+                        const isLast = valueCol && j === row.cells.length - 1;
                         return (
                           <td
                             key={j}
@@ -175,6 +179,7 @@ function renderBlock(block: ContentBlock, idx: number) {
           )}
         </div>
       );
+    }
     case "faq":
       return (
         <Accordion key={idx} type="single" collapsible className="w-full">
