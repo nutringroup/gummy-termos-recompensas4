@@ -15,7 +15,7 @@
     {
       "icon": "Users",
       "label": "Quem participa",
-      "value": "Afiliadas TikTok Shop",
+      "value": "Creators afiliados(as) do TikTok Shop",
       "sublabel": "Conta ativa + Comunidade Gummy",
       "highlight": false
     },
@@ -42,7 +42,7 @@
           "type": "list",
           "items": [
             {
-              "text": "Tenha conta ativa como afiliada no TikTok Shop da Gummy Original.",
+              "text": "Tenha conta ativa como afiliado(a) no TikTok Shop da Gummy Original.",
               "variant": "check"
             },
             {
@@ -54,11 +54,11 @@
               "variant": "check"
             },
             {
-              "text": "A cada vídeo postado, registre o link no formulário da campanha, com o produto e a narrativa que você usou.",
+              "text": "A cada vídeo postado, registre o link no [formulário da campanha](https://forms.monday.com/forms/5235023e7af4de28f396dec2f63ec46f?r=use1), com o produto e a narrativa que você usou.",
               "variant": "check"
             },
             {
-              "text": "Esteja de acordo com todas as regras deste documento. Quem não cumpre algum desses itens é desclassificada automaticamente.",
+              "text": "Esteja de acordo com todas as regras deste documento. Quem não cumpre algum desses itens é desclassificado(a) automaticamente.",
               "variant": "check"
             }
           ]
@@ -221,7 +221,7 @@
                 "**Presente de cuidado**",
                 "O produto como presente de Natal ou amigo secreto",
                 "\"Presente de amigo secreto resolvido\"",
-                "05 a 18/12"
+                "05 a 21/12"
               ]
             },
             {
@@ -452,7 +452,7 @@
         },
         {
           "type": "paragraph",
-          "text": "**4. Top 10 em volume:** as 10 creators com mais vídeos narrativos aprovados no mês recebem **R$ 150** cada. Em caso de empate, ganha quem vendeu mais. O ranking parcial sai toda segunda no grupo."
+          "text": "**4. Top 10 em volume:** os(as) 10 creators com mais vídeos narrativos aprovados no mês recebem **R$ 150** cada. Em caso de empate, ganha quem vendeu mais. O ranking parcial sai toda segunda no grupo."
         },
         {
           "type": "note",
@@ -481,21 +481,21 @@
             {
               "cells": [
                 "**Lançamento Vinagre de Maçã com Cromo - Nova Fórmula**",
-                "Mínimo de 5 vídeos narrativos do novo Vinagre de Maçã com Cromo",
+                "Mínimo de 5 vídeos narrativos do novo Vinagre de Maçã com Cromo, postados entre 13 e 15/12",
                 "13 a 15/12"
               ]
             },
             {
               "cells": [
                 "**Kits de Natal**",
-                "Mínimo de 5 vídeos narrativos de kit, com o kit no carrinho",
+                "Mínimo de 5 vídeos narrativos de kit, com o kit no carrinho, postados entre 19 e 21/12",
                 "19 a 21/12"
               ]
             },
             {
               "cells": [
                 "**Ano Novo, Nova Rotina**",
-                "Mínimo de 5 vídeos narrativos de qualquer produto da campanha, com a narrativa de novos hábitos",
+                "Mínimo de 5 vídeos narrativos de qualquer produto da campanha, com a narrativa de novos hábitos, postados entre 26 e 28/12",
                 "26 a 28/12"
               ]
             }
@@ -528,7 +528,7 @@
               "highlight": true
             }
           ],
-          "caption": "Bônus de vídeo nos sprints de Lançamento e de Ano Novo (vendas válidas na janela)"
+          "caption": "Bônus de vídeo nos sprints de Lançamento e de Ano Novo (vendas válidas na janela. No Sprint de Ano Novo, contam as vendas dos vídeos postados na janela até 04/01)"
         },
         {
           "type": "table",
@@ -727,7 +727,7 @@
             {
               "cells": [
                 "Narrativa \"Presente de cuidado\"",
-                "05 a 18/12"
+                "05 a 21/12"
               ]
             },
             {
@@ -762,7 +762,7 @@
             },
             {
               "cells": [
-                "Divulgação das vencedoras, Top 5 e Top 10",
+                "Divulgação dos(as) creators vencedores(as), Top 5 e Top 10",
                 "até 15/01"
               ]
             },
@@ -781,7 +781,7 @@
             {
               "cells": [
                 "Pagamento em PIX, com Nota Fiscal",
-                "até 35 dias após a validação final"
+                "até 24/02/2027"
               ]
             }
           ]
@@ -818,7 +818,7 @@
               "variant": "check"
             },
             {
-              "text": "Se a sua taxa de reembolso no mês passar de **15%**, os bônus da campanha não são pagos.",
+              "text": "Se a sua taxa de reembolso no mês passar de **15%** (valor reembolsado ÷ vendas do mês), os bônus da campanha não são pagos.",
               "variant": "check"
             },
             {
@@ -889,15 +889,15 @@
           "type": "list",
           "items": [
             {
-              "text": "A comissão de afiliada continua sendo paga diretamente pelo TikTok. Os bônus da campanha são extras, pagos em **PIX**.",
+              "text": "A comissão de afiliado(a) continua sendo paga diretamente pelo TikTok. Os bônus da campanha são extras, pagos em **PIX**.",
               "variant": "check"
             },
             {
-              "text": "A divulgação das vencedoras sai até **15/01/2027**.",
+              "text": "A divulgação dos(as) creators vencedores(as) sai até **15/01/2027**.",
               "variant": "check"
             },
             {
-              "text": "Envie a comprovação dos seus resultados (vídeos, lives e GMV) e o formulário de resgate até **20/01/2027 às 23h59** (horário de Brasília).",
+              "text": "Envie a comprovação dos seus resultados (vídeos, lives e GMV) e o [formulário de resgate](https://forms.monday.com/forms/70355a6fbde1d75a4394150f34ebe6f3?r=use1) até **20/01/2027 às 23h59** (horário de Brasília).",
               "variant": "check"
             },
             {
@@ -905,11 +905,11 @@
               "variant": "check"
             },
             {
-              "text": "Os impostos sobre a premiação são de responsabilidade da creator.",
+              "text": "Os impostos sobre a premiação são de responsabilidade do(a) creator.",
               "variant": "check"
             },
             {
-              "text": "O pagamento é feito em até **35 dias** após a validação final dos resultados.",
+              "text": "O pagamento é feito até **24/02/2027**.",
               "variant": "check"
             }
           ]
@@ -928,11 +928,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "**Uso do conteúdo:** ao participar, você autoriza a Gummy Original a usar os conteúdos publicados durante a campanha em TikTok Ads, Meta Ads, futuras campanhas de marketing e materiais institucionais. Se não concordar, avise a Gummy por escrito antes do início da campanha."
+          "text": "**Uso do conteúdo:** ao preencher o formulário de autorização de uso de imagem, você autoriza a Gummy Original a usar os conteúdos publicados durante a campanha em TikTok Ads, Meta Ads, futuras campanhas de marketing e materiais institucionais. Sem essa autorização, os vídeos não entram na campanha."
         },
         {
           "type": "paragraph",
-          "text": "**Mudanças na campanha:** a Gummy Original pode modificar, suspender ou encerrar a campanha a qualquer momento por necessidade operacional, avisando as participantes pelos canais oficiais."
+          "text": "**Mudanças na campanha:** a Gummy Original pode modificar, suspender ou encerrar a campanha a qualquer momento por necessidade operacional, avisando os(as) creators participantes pelos canais oficiais."
         },
         {
           "type": "note",
@@ -971,19 +971,19 @@
             },
             {
               "question": "Preciso emitir Nota Fiscal?",
-              "answer": "Sim. A Nota Fiscal é obrigatória para receber a premiação, e os impostos são de responsabilidade da creator."
+              "answer": "Sim. A Nota Fiscal é obrigatória para receber a premiação, e os impostos são de responsabilidade do(a) creator."
             },
             {
               "question": "Como recebo?",
-              "answer": "Envie a comprovação e o formulário de resgate até 20/01. O pagamento sai em PIX em até 35 dias após a validação final."
+              "answer": "Envie a comprovação e o [formulário de resgate](https://forms.monday.com/forms/70355a6fbde1d75a4394150f34ebe6f3?r=use1) até 20/01. O pagamento sai em PIX até 24/02/2027."
             },
             {
               "question": "A Gummy pode usar meus vídeos em anúncios?",
-              "answer": "Sim. Ao participar, você autoriza o uso em TikTok Ads, Meta Ads, campanhas e materiais da marca. Se não concordar, avise por escrito antes de 05/12."
+              "answer": "Sim, desde que você tenha preenchido o formulário de autorização de uso de imagem. Sem a autorização, os vídeos não entram na campanha."
             },
             {
               "question": "Se eu não bater nenhuma faixa, ainda ganho comissão?",
-              "answer": "Sim. A comissão de afiliada é paga normalmente pelo TikTok."
+              "answer": "Sim. A comissão de afiliado(a) é paga normalmente pelo TikTok."
             },
             {
               "question": "Onde tiro dúvidas?",
